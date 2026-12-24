@@ -1,0 +1,7 @@
+import json
+from google.colab import files
+
+result = {"movie": "Toy Story", "recommendations": recommend("Toy Story").to_dict()}
+with open("response.json", "w") as f:
+    json.dump(result, f, indent=2)
+files.download("response.json")
